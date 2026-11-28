@@ -3,6 +3,7 @@
 Uso (desde la carpeta del proyecto):  python3 herramientas/generar.py
 Las páginas generadas son HTML normal: Vercel las sirve tal cual, sin compilar nada.
 """
+import hashlib
 import html
 import json
 import os
@@ -105,8 +106,20 @@ def pie():
 </footer>'''
 
 
+def version():
+    """Huella de los archivos de assets: cambia en cada versión para que el navegador no use copias viejas."""
+    h = hashlib.sha1()
+    for nombre in ('styles.css', 'app.js', 'textos.js'):
+        ruta = os.path.join(RAIZ, 'assets', nombre)
+        if os.path.exists(ruta):
+            h.update(open(ruta, 'rb').read())
+    h.update(json.dumps(T, ensure_ascii=False, sort_keys=True).encode('utf-8'))
+    return h.hexdigest()[:10]
+
+
 def pagina(activa, titulo_k, cuerpo, archivo):
     titulo = es(titulo_k)
+    v = version()
     doc = f'''<!doctype html>
 <html lang="es">
 <head>
@@ -119,9 +132,9 @@ def pagina(activa, titulo_k, cuerpo, archivo):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
-<script src="assets/textos.js" defer></script>
-<script src="assets/app.js" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v={v}">
+<script src="assets/textos.js?v={v}" defer></script>
+<script src="assets/app.js?v={v}" defer></script>
 </head>
 <body data-pagina="{activa}">
 {cabecera(activa)}

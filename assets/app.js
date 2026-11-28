@@ -35,9 +35,11 @@
   /* ---------- Idioma ---------- */
   function aplicarIdioma() {
     document.documentElement.lang = idioma;
-    $$('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
-    $$('[data-t-ph]').forEach(function (el) { el.placeholder = t(el.getAttribute('data-t-ph')); });
+    // Si falta una traducción, se deja el texto que ya trae la página.
+    $$('[data-t]').forEach(function (el) { if (TEXTOS[el.getAttribute('data-t')]) el.textContent = t(el.getAttribute('data-t')); });
+    $$('[data-t-ph]').forEach(function (el) { if (TEXTOS[el.getAttribute('data-t-ph')]) el.placeholder = t(el.getAttribute('data-t-ph')); });
     $$('[data-t-aria]').forEach(function (el) {
+      if (!TEXTOS[el.getAttribute('data-t-aria')]) return;
       var actual = el.getAttribute('aria-label') || '';
       var resto = actual.indexOf('[') > -1 ? ' ' + actual.slice(actual.indexOf('[')) : '';
       el.setAttribute('aria-label', t(el.getAttribute('data-t-aria')) + resto);
