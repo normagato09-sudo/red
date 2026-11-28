@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t-title="tit_perfil">Mi perfil · [NOMBRE DE LA RED]</title>
+<meta name="description" content="Aquí nadie cobra nada: nos ayudamos entre vecinos.">
+<meta name="theme-color" content="#1D4F73">
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/textos.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-pagina="perfil">
+<a class="saltar" href="#contenido" data-t="saltar">Saltar al contenido</a>
+<header class="cabecera">
+<div class="contenedor cabecera__barra">
+<a class="marca" href="index.html" data-t-aria="irInicio" aria-label="Ir al inicio"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="31" cy="13" r="7" fill="#F2C14E"></circle><path d="M5 24 L22 11 L39 24" fill="none" stroke="#C0562F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 23 V36 H35 V23" fill="none" stroke="#1C2A26" stroke-width="3" stroke-linejoin="round"></path><path d="M4 40 C10 37 15 43 22 40 S34 37 40 40" fill="none" stroke="#1D4F73" stroke-width="2.5" stroke-linecap="round"></path></svg><span class="marca__texto"><strong class="marca__nombre">[NOMBRE DE LA RED]</strong><span data-t="lema" class="marca__lema">Vecinos del Empordà</span></span></a>
+<div class="cabecera__acciones">
+<div class="pastilla" role="group" data-t-aria="idioma" aria-label="Idioma">
+<button type="button" data-idioma="es" lang="es" aria-pressed="true">ES</button>
+<button type="button" data-idioma="ca" lang="ca" aria-pressed="false">CA</button>
+</div>
+<button type="button" class="boton-menu" aria-expanded="false" aria-controls="menu">
+<svg class="icono-abrir" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+<svg class="icono-cerrar" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+<span data-t="menu">Menú</span>
+</button>
+</div>
+</div>
+<nav id="menu" class="menu" data-t-aria="menu" aria-label="Menú" hidden>
+<div class="contenedor menu__dentro">
+<ul class="menu__lista"><li><a class="menu__enlace" href="index.html"><span><strong data-t="m_inicio">Inicio</strong><small data-t="md_inicio">Pedir o buscar un viaje</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="plataformas.html"><span><strong data-t="m_plataformas">Plataformas</strong><small data-t="md_plataformas">Viajes y lo que vendrá</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="puntos.html"><span><strong data-t="m_puntos">Puntos</strong><small data-t="md_puntos">Cómo se ganan y se regalan</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="confianza.html"><span><strong data-t="m_confianza">Confianza</strong><small data-t="md_confianza">Caras, normas y seguridad</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="ayuda.html"><span><strong data-t="m_ayuda">Ayuda</strong><small data-t="md_ayuda">Te enseñamos paso a paso</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="ideas.html"><span><strong data-t="m_ideas">Ideas</strong><small data-t="md_ideas">Propón y vota</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="nosotros.html"><span><strong data-t="m_nosotros">Quiénes somos</strong><small data-t="md_nosotros">Una familia del Empordà</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li><li><a class="menu__enlace" href="contacto.html"><span><strong data-t="m_contacto">Contacto</strong><small data-t="md_contacto">Escríbenos</small></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></li></ul>
+<div class="menu__botones">
+<a class="boton boton--linea" href="perfil.html" data-t="entrar">Entrar</a>
+<a class="boton boton--mar" href="perfil.html" data-t="crearCuenta">Crear mi cuenta</a>
+</div>
+</div>
+</nav>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="contenedor seccion" style="display:flex;flex-direction:column;gap:24px;padding-top:clamp(28px,5vw,64px)">
+<section class="tarjeta" style="padding:0;overflow:hidden;border-radius:32px" aria-labelledby="mi-nombre">
+<div class="perfil__portada" aria-hidden="true"><svg viewBox="0 0 600 130" preserveAspectRatio="none"><path d="M0 80 C80 50 160 110 260 80 S440 40 600 75 V130 H0 Z" fill="#163C59"></path><path d="M0 105 C100 85 200 125 320 100 S500 85 600 100 V130 H0 Z" fill="#C0562F" opacity="0.85"></path></svg></div>
+<div class="perfil__cabeza">
+<div class="cara cara--hueco" role="img" data-t-aria="f_miFoto" aria-label="Tu foto" style="width:148px;height:148px;border-width:6px;background:var(--teja-claro);color:var(--teja-oscuro);font-size:15px">TU FOTO</div>
+<div style="flex:999 1 260px;min-width:0;display:flex;flex-direction:column;gap:4px;padding-bottom:6px">
+<h1 data-t="f_nombre" id="mi-nombre" style="font-size:clamp(32px,4.6vw,44px)">[NOMBRE]</h1><span data-t="f_pueblo" class="suave" style="font-size:19px">de [PUEBLO]</span>
+</div>
+</div>
+<ul class="perfil__datos">
+<li data-t="f_valoracion" style="background:var(--sol-claro)">[X,X] de valoración</li><li data-t="f_viajes" style="background:var(--mar-claro)">[X] viajes</li><li data-t="f_prestamos" style="background:var(--olivo-claro)">[X] préstamos</li><li data-t="f_verif" style="background:var(--piedra)">✓ Teléfono verificado</li>
+</ul>
+</section>
+
+<section class="saldo" aria-labelledby="mis-puntos">
+<div style="display:flex;flex-direction:column;gap:2px">
+<h2 id="mis-puntos" style="font-family:var(--fuente-texto);font-size:18px;font-weight:700;letter-spacing:0;color:#D6DDD8" data-t="f_puntos">Tus puntos · sirven en toda la red</h2>
+<strong class="saldo__cifra" aria-live="polite"><span id="saldo">120</span> <span data-t="f_pts">puntos</span></strong>
+<span data-t="f_ejemplo" style="font-size:16px;color:#B9C3BD">Saldo de ejemplo para probar</span>
+</div>
+<button type="button" class="boton boton--sol" id="abrir-regalo" aria-expanded="false" aria-controls="regalar" style="min-height:60px" data-t="f_regalar">Regalar puntos</button>
+</section>
+
+<form class="tarjeta formulario sube" id="regalar" aria-labelledby="regalar-tit" novalidate hidden style="border-color:var(--teja);border-radius:28px;padding:clamp(22px,3vw,30px);flex-direction:row;flex-wrap:wrap;align-items:flex-end">
+<h2 data-t="f_regTit" id="regalar-tit" style="flex-basis:100%;font-size:26px">Regalar puntos a un vecino</h2>
+<label class="campo" style="flex:2 1 260px"><span data-t="f_aQuien">¿A quién?</span><input type="text" name="quien" maxlength="60" data-t-ph="f_aQuienPh" placeholder="Nombre o pueblo"></label>
+<label class="campo" style="flex:1 1 150px"><span data-t="f_cuantos">¿Cuántos?</span><input type="number" name="cuantos" inputmode="numeric" min="1" value="10"></label>
+<button type="submit" class="boton boton--teja" style="flex:1 1 170px;min-height:56px" data-t="f_regBtn">Regalar</button>
+<p class="aviso aviso--error" id="error-regalo" role="alert" hidden style="flex-basis:100%"></p>
+</form>
+<p class="aviso aviso--ok sube" id="hecho-regalo" role="status" hidden style="padding:16px 20px;border-radius:18px;font-size:18px"></p>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<section class="tarjeta" style="flex:2 1 440px;min-width:0;border-radius:28px;padding:clamp(22px,3vw,30px)" aria-labelledby="historial">
+<h2 data-t="f_historial" id="historial" style="font-size:26px;margin-bottom:12px">Historial de puntos</h2>
+<ul class="historial" id="historial-lista">
+<li><span data-t="f_h1">Viaje a la estación (conduces tú)</span><strong class="mas">+[X]</strong></li>
+<li><span data-t="f_h2">Te dejan una herramienta</span><strong class="menos">−[X]</strong></li>
+<li><span data-t="f_h3">Bienvenida a la red</span><strong class="mas">+[X]</strong></li>
+</ul>
+</section>
+<section style="flex:1 1 320px;min-width:0;background:var(--teja-claro);border-radius:28px;padding:clamp(22px,3vw,30px);display:flex;flex-direction:column;gap:14px" aria-labelledby="ayudo">
+<h2 data-t="f_ayudo" id="ayudo" style="font-size:26px">Personas que ayudo</h2><p data-t="f_ayudoTxt" style="font-size:17px;color:#4A2A18">Pide viajes para un familiar o un vecino que no usa el móvil.</p>
+<p id="ayudo-vacio" style="padding:18px;border-radius:16px;border:2px dashed #D9B7A5;font-size:17px;color:#4A2A18;text-align:center" data-t="f_nadie">Todavía no has añadido a nadie.</p>
+<ul id="ayudo-lista" style="display:flex;flex-direction:column;gap:10px"></ul>
+<form class="formulario sube" id="form-persona" novalidate hidden style="gap:10px;padding:14px;border-radius:16px;background:#fff">
+<label class="campo" style="font-size:16px"><span data-t="f_pNombre">Su nombre</span><input type="text" name="nombre" maxlength="60" required></label>
+<label class="campo" style="font-size:16px"><span data-t="f_pRel">¿Quién es para ti?</span><input type="text" name="relacion" maxlength="60" data-t-ph="f_pRelPh" placeholder="Ej.: mi abuela"></label>
+<button type="submit" class="boton boton--mar boton--ancho" style="min-height:52px;font-size:18px" data-t="f_guardar">Guardar</button>
+</form>
+<button type="button" class="boton boton--linea boton--ancho" id="abrir-persona" aria-expanded="false" aria-controls="form-persona" style="min-height:56px;font-size:18px" data-t="f_anadir">Añadir una persona</button>
+</section>
+</div>
+</div>
+</main>
+<footer class="pie">
+<svg class="pie__ola" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28 V14 Q30 0 60 14 T120 14 T180 14 T240 14 T300 14 T360 14 T420 14 T480 14 T540 14 T600 14 T660 14 T720 14 T780 14 T840 14 T900 14 T960 14 T1020 14 T1080 14 T1140 14 T1200 14 T1260 14 T1320 14 T1380 14 T1440 14 V28 Z" fill="#1C2A26"></path></svg>
+<div class="contenedor pie__dentro">
+<div class="pie__marca"><strong>[NOMBRE DE LA RED]</strong><span data-t="pieZona">Pueblos del Baix y l’Alt Empordà</span><small data-t="pieSinDinero">Aquí nadie cobra nada: nos ayudamos entre vecinos.</small></div>
+<ul class="pie__enlaces"><li><a href="plataformas.html" data-t="m_plataformas">Plataformas</a></li><li><a href="puntos.html" data-t="m_puntos">Puntos</a></li><li><a href="confianza.html" data-t="m_normas">Normas</a></li><li><a href="ayuda.html" data-t="m_ayuda">Ayuda</a></li><li><a href="ideas.html" data-t="m_ideas">Ideas</a></li><li><a href="nosotros.html" data-t="m_nosotros">Quiénes somos</a></li><li><a href="contacto.html" data-t="m_contacto">Contacto</a></li><li><a href="#privacidad" data-t="privacidad">Privacidad</a></li></ul>
+</div>
+</footer>
+</body>
+</html>
