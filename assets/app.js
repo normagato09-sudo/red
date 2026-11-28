@@ -91,21 +91,9 @@
     });
   });
 
-  /* ---------- Inicio: pedir un viaje ---------- */
-  var paraOtra = $('#para-otra');
-  if (paraOtra) {
-    paraOtra.addEventListener('change', function () {
-      mostrar($('#otra-persona'), paraOtra.checked);
-      paraOtra.setAttribute('aria-expanded', String(paraOtra.checked));
-    });
-  }
-  var formViaje = $('#form-viaje');
-  if (formViaje) {
-    formViaje.addEventListener('submit', function (e) {
-      e.preventDefault();
-      mostrar($('#buscando'), true);
-    });
-  }
+  /* ---------- Plataformas: ir a Viajes (tendrá su propia web) ---------- */
+  var irViajes = $('#ir-viajes');
+  if (irViajes) irViajes.addEventListener('click', function () { mostrar($('#viajes-pronto'), true); });
 
   /* ---------- Plataformas: avísame ---------- */
   var avisar = $('#avisar');

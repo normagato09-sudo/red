@@ -57,16 +57,16 @@ window.TEXTOS = {
 "ca": "Inici"
 },
 "md_inicio": {
-"es": "Pedir o buscar un viaje",
-"ca": "Demanar o buscar un viatge"
+"es": "Qué es la red y cómo funciona",
+"ca": "Què és la xarxa i com funciona"
 },
 "m_plataformas": {
 "es": "Plataformas",
 "ca": "Plataformes"
 },
 "md_plataformas": {
-"es": "Viajes y lo que vendrá",
-"ca": "Viatges i el que vindrà"
+"es": "Viajes, herramientas y lo que vendrá",
+"ca": "Viatges, eines i el que vindrà"
 },
 "m_puntos": {
 "es": "Puntos",
@@ -121,8 +121,8 @@ window.TEXTOS = {
 "ca": "Normes"
 },
 "tit_inicio": {
-"es": "Un vecino te lleva",
-"ca": "Un veí t’hi porta"
+"es": "Vecinos que se ayudan",
+"ca": "Veïns que s’ajuden"
 },
 "tit_perfil": {
 "es": "Mi perfil",
@@ -133,100 +133,128 @@ window.TEXTOS = {
 "ca": "Baix i Alt Empordà"
 },
 "i_h1a": {
-"es": "¿Tienes que ir a algún sitio?",
-"ca": "Has d’anar a algun lloc?"
+"es": "Vecinos que se ayudan,",
+"ca": "Veïns que s’ajuden,"
 },
 "i_h1b": {
-"es": "Un vecino te lleva.",
-"ca": "Un veí t’hi porta."
+"es": "sin dinero de por medio.",
+"ca": "sense diners pel mig."
 },
 "i_sub": {
-"es": "Sin pagar nada. Quien lleva a alguien gana puntos, y los puntos sirven en toda la red.",
-"ca": "Sense pagar res. Qui porta algú guanya punts, i els punts serveixen a tota la xarxa."
+"es": "Una red de plataformas para los pueblos del Empordà. Con una sola cuenta pides y ofreces ayuda en todas: un viaje, una herramienta y lo que vaya llegando.",
+"ca": "Una xarxa de plataformes per als pobles de l’Empordà. Amb un sol compte demanes i ofereixes ajuda a totes: un viatge, una eina i el que vagi arribant."
 },
-"i_ejemploAria": {
-"es": "Ejemplo de viaje",
-"ca": "Exemple de viatge"
+"i_verPlat": {
+"es": "Ver las plataformas",
+"ca": "Veure les plataformes"
+},
+"i_comoCta": {
+"es": "Cómo funciona",
+"ca": "Com funciona"
+},
+"i_mapaAria": {
+"es": "Una cuenta para todas las plataformas",
+"ca": "Un compte per a totes les plataformes"
+},
+"i_mapaTit": {
+"es": "Una cuenta, todas las plataformas",
+"ca": "Un compte, totes les plataformes"
+},
+"i_tuCuenta": {
+"es": "Tu cuenta",
+"ca": "El teu compte"
+},
+"i_tuCuentaTxt": {
+"es": "Tu foto, tu pueblo, tus puntos y tus valoraciones",
+"ca": "La teva foto, el teu poble, els teus punts i les teves valoracions"
 },
 "i_fotoVecina": {
-"es": "Foto de la vecina",
-"ca": "Foto de la veïna"
+"es": "Foto de ejemplo",
+"ca": "Foto d’exemple"
 },
-"i_ejemplo": {
-"es": "Así se ve un viaje",
-"ca": "Així es veu un viatge"
+"i_platViajes": {
+"es": "Viajes",
+"ca": "Viatges"
 },
-"i_de": {
-"es": "de",
-"ca": "de"
+"i_platViajesTxt": {
+"es": "Un vecino te lleva",
+"ca": "Un veí t’hi porta"
 },
-"i_exViaje": {
-"es": "Va a la estación de Flaçà · sábado, 9:00",
-"ca": "Va a l’estació de Flaçà · dissabte, 9:00"
+"i_platHerr": {
+"es": "Herramientas de jardín",
+"ca": "Eines de jardí"
 },
-"i_exPlazas": {
-"es": "2 plazas libres",
-"ca": "2 places lliures"
+"i_platHerrTxt": {
+"es": "Pide prestado, presta",
+"ca": "Demana prestat, deixa"
 },
-"i_form": {
-"es": "Pedir un viaje",
-"ca": "Demanar un viatge"
+"i_platMas": {
+"es": "Las siguientes",
+"ca": "Les següents"
 },
-"i_desde": {
-"es": "Desde",
-"ca": "Des de"
+"i_platMasTxt": {
+"es": "Las decidís vosotros",
+"ca": "Les decidiu vosaltres"
 },
-"i_desdePh": {
-"es": "Tu pueblo",
-"ca": "El teu poble"
+"i_primera": {
+"es": "La primera",
+"ca": "La primera"
 },
-"i_hasta": {
-"es": "Hasta",
-"ca": "Fins a"
+"i_pronto": {
+"es": "Muy pronto",
+"ca": "Molt aviat"
 },
-"i_hastaPh": {
-"es": "Estación, médico, otro pueblo…",
-"ca": "Estació, metge, un altre poble…"
+"i_ideas": {
+"es": "Ideas",
+"ca": "Idees"
 },
-"i_cuando": {
-"es": "Día y hora",
-"ca": "Dia i hora"
+"i_comoTit": {
+"es": "Cómo funciona la red",
+"ca": "Com funciona la xarxa"
 },
-"i_cuandoPh": {
-"es": "Ej.: sábado a las 9",
-"ca": "Ex.: dissabte a les 9"
+"i_comoSub": {
+"es": "Cuatro pasos, igual en todas las plataformas.",
+"ca": "Quatre passos, igual a totes les plataformes."
 },
-"i_otra": {
-"es": "Es para otra persona (un familiar, un vecino…)",
-"ca": "És per a una altra persona (un familiar, un veí…)"
+"i_c1t": {
+"es": "Crea tu cuenta",
+"ca": "Crea el teu compte"
 },
-"i_oNombre": {
-"es": "Su nombre",
-"ca": "El seu nom"
+"i_c1x": {
+"es": "Una sola, con tu foto real y tu pueblo. Te sirve para todas las plataformas.",
+"ca": "Només un, amb la teva foto real i el teu poble. Et serveix per a totes les plataformes."
 },
-"i_oNombrePh": {
-"es": "Ej.: mi abuela Rosa",
-"ca": "Ex.: la meva àvia Rosa"
+"i_c2t": {
+"es": "Elige una plataforma",
+"ca": "Tria una plataforma"
 },
-"i_oTel": {
-"es": "Su teléfono",
-"ca": "El seu telèfon"
+"i_c2x": {
+"es": "Cada una resuelve una necesidad del pueblo y tiene sus propias normas.",
+"ca": "Cadascuna resol una necessitat del poble i té les seves pròpies normes."
 },
-"i_oNota": {
-"es": "Los puntos se descuentan de tu cuenta y el vecino que conduce la llamará a ella.",
-"ca": "Els punts es descompten del teu compte i el veí que condueix la trucarà a ella."
+"i_c3t": {
+"es": "Ayuda y gana puntos",
+"ca": "Ajuda i guanya punts"
 },
-"i_buscar": {
-"es": "Buscar viajes",
-"ca": "Buscar viatges"
+"i_c3x": {
+"es": "Cuando ayudas a alguien, ganas puntos y valoraciones.",
+"ca": "Quan ajudes algú, guanyes punts i valoracions."
 },
-"i_buscando": {
-"es": "Muy pronto podrás ver aquí los viajes de tus vecinos. De momento, si lo necesitas, pide ayuda y te lo organizamos nosotros.",
-"ca": "Molt aviat podràs veure aquí els viatges dels teus veïns. De moment, si ho necessites, demana ajuda i t’ho organitzem nosaltres."
+"i_c4t": {
+"es": "Úsalos donde quieras",
+"ca": "Fes-los servir on vulguis"
 },
-"i_ofrecer": {
-"es": "¿Tienes coche? Ofrece tus plazas libres →",
-"ca": "Tens cotxe? Ofereix les places lliures →"
+"i_c4x": {
+"es": "Gástalos en cualquier plataforma o regálaselos a un vecino.",
+"ca": "Gasta’ls a qualsevol plataforma o regala’ls a un veí."
+},
+"i_otraTit": {
+"es": "¿Y si es para otra persona?",
+"ca": "I si és per a una altra persona?"
+},
+"i_otraTxt": {
+"es": "Puedes pedir ayuda en cualquier plataforma para un familiar o un vecino que no usa el móvil. Los puntos salen de tu cuenta.",
+"ca": "Pots demanar ajuda a qualsevol plataforma per a un familiar o un veí que no fa servir el mòbil. Els punts surten del teu compte."
 },
 "i_ptsTit": {
 "es": "Tus puntos sirven en toda la red.",
@@ -245,8 +273,8 @@ window.TEXTOS = {
 "ca": "Els pobles que més s’ajuden"
 },
 "i_rankSub": {
-"es": "Viajes y préstamos entre vecinos este mes.",
-"ca": "Viatges i préstecs entre veïns aquest mes."
+"es": "Ayudas entre vecinos en toda la red este mes.",
+"ca": "Ajudes entre veïns a tota la xarxa aquest mes."
 },
 "i_rankReset": {
 "es": "Empieza de cero cada mes",
@@ -257,16 +285,16 @@ window.TEXTOS = {
 "ca": "[X] ajudes"
 },
 "i_a1t": {
-"es": "Plataformas",
-"ca": "Plataformes"
+"es": "Ideas",
+"ca": "Idees"
 },
 "i_a1x": {
-"es": "Viajes ya funciona. Herramientas de jardín, muy pronto.",
-"ca": "Viatges ja funciona. Eines de jardí, molt aviat."
+"es": "Propón la próxima plataforma y vota las de los demás.",
+"ca": "Proposa la propera plataforma i vota les dels altres."
 },
 "i_a1c": {
-"es": "Ver plataformas",
-"ca": "Veure plataformes"
+"es": "Proponer una idea",
+"ca": "Proposar una idea"
 },
 "i_a2t": {
 "es": "Confianza",
@@ -297,16 +325,16 @@ window.TEXTOS = {
 "ca": "Les plataformes de la xarxa"
 },
 "p_sub": {
-"es": "Una sola cuenta para todas. Cada una tiene sus normas, pero tus puntos, tu cara y tus valoraciones te acompañan siempre.",
-"ca": "Un sol compte per a totes. Cadascuna té les seves normes, però els teus punts, la teva cara i les teves valoracions t’acompanyen sempre."
+"es": "Cada plataforma resuelve una necesidad del pueblo y tiene su propia web y sus normas. Entras en todas con la misma cuenta, y tus puntos, tu cara y tus valoraciones te acompañan siempre.",
+"ca": "Cada plataforma resol una necessitat del poble i té la seva pròpia web i les seves normes. Hi entres amb el mateix compte, i els teus punts, la teva cara i les teves valoracions t’acompanyen sempre."
 },
 "p_viajes": {
 "es": "Viajes",
 "ca": "Viatges"
 },
 "p_funciona": {
-"es": "Ya funciona",
-"ca": "Ja funciona"
+"es": "La primera",
+"ca": "La primera"
 },
 "p_viajesTxt": {
 "es": "Para cuando tienes que ir a la estación, al médico o a otro pueblo y no tienes coche. Y para cuando vas igualmente y te sobra sitio.",
@@ -327,6 +355,14 @@ window.TEXTOS = {
 "p_pasTxt": {
 "es": "Apúntate a un viaje que ya existe o pide uno nuevo. También puedes pedirlo para otra persona.",
 "ca": "Apunta’t a un viatge que ja existeix o demana’n un de nou. També el pots demanar per a una altra persona."
+},
+"p_irViajes": {
+"es": "Ir a Viajes",
+"ca": "Anar a Viatges"
+},
+"p_viajesPronto": {
+"es": "Viajes tendrá su propia web, con tu misma cuenta. Está en camino.",
+"ca": "Viatges tindrà la seva pròpia web, amb el mateix compte. És en camí."
 },
 "p_pedir": {
 "es": "Pedir un viaje",
@@ -413,12 +449,12 @@ window.TEXTOS = {
 "ca": "Guanyes punts quan…"
 },
 "u_g1": {
-"es": "Llevas a alguien en tu coche",
-"ca": "Portes algú amb el teu cotxe"
+"es": "Llevas a alguien en tu coche (Viajes)",
+"ca": "Portes algú amb el teu cotxe (Viatges)"
 },
 "u_g2": {
-"es": "Dejas una herramienta",
-"ca": "Deixes una eina"
+"es": "Dejas una herramienta (Herramientas)",
+"ca": "Deixes una eina (Eines)"
 },
 "u_g3": {
 "es": "Te unes a la red",
@@ -429,12 +465,12 @@ window.TEXTOS = {
 "ca": "Gastes punts quan…"
 },
 "u_s1": {
-"es": "Un vecino te lleva",
-"ca": "Un veí et porta"
+"es": "Un vecino te lleva (Viajes)",
+"ca": "Un veí et porta (Viatges)"
 },
 "u_s2": {
-"es": "Te dejan una herramienta",
-"ca": "Et deixen una eina"
+"es": "Te dejan una herramienta (Herramientas)",
+"ca": "Et deixen una eina (Eines)"
 },
 "u_pendiente": {
 "es": "Cuántos puntos da cada cosa lo decidiremos pronto, y cada plataforma tendrá sus cantidades.",
@@ -461,8 +497,8 @@ window.TEXTOS = {
 "ca": "Confiança entre veïns"
 },
 "c_sub": {
-"es": "Antes de subir al coche de alguien o de dejarle algo, sabes quién es, de dónde es y qué opinan los demás.",
-"ca": "Abans de pujar al cotxe d’algú o de deixar-li alguna cosa, saps qui és, d’on és i què en pensen els altres."
+"es": "En todas las plataformas, antes de quedar con alguien sabes quién es, de dónde es y qué opinan los demás.",
+"ca": "A totes les plataformes, abans de quedar amb algú saps qui és, d’on és i què en pensen els altres."
 },
 "c_ejemplo": {
 "es": "Ejemplo de perfil",
@@ -493,24 +529,24 @@ window.TEXTOS = {
 "ca": "Valoracions"
 },
 "c_2x": {
-"es": "Después de cada viaje o préstamo, las dos personas se valoran.",
-"ca": "Després de cada viatge o préstec, les dues persones es valoren."
+"es": "Después de cada ayuda, las dos personas se valoran. Las valoraciones se ven en toda la red.",
+"ca": "Després de cada ajuda, les dues persones es valoren. Les valoracions es veuen a tota la xarxa."
 },
 "c_3t": {
 "es": "Chat en la web",
 "ca": "Xat a la web"
 },
 "c_3x": {
-"es": "Habláis aquí dentro. El teléfono solo se comparte cuando el viaje está confirmado.",
-"ca": "Parleu aquí dins. El telèfon només es comparteix quan el viatge està confirmat."
+"es": "Habláis dentro de la red. El teléfono solo se comparte cuando ya habéis quedado.",
+"ca": "Parleu dins de la xarxa. El telèfon només es comparteix quan ja heu quedat."
 },
 "c_4t": {
 "es": "Verificación",
 "ca": "Verificació"
 },
 "c_4x": {
-"es": "Teléfono verificado para todos y carnet de conducir para quien conduce.",
-"ca": "Telèfon verificat per a tothom i carnet de conduir per a qui condueix."
+"es": "Teléfono verificado para todos. Y cada plataforma pide lo que haga falta: por ejemplo, el carnet para conducir en Viajes.",
+"ca": "Telèfon verificat per a tothom. I cada plataforma demana el que calgui: per exemple, el carnet per conduir a Viatges."
 },
 "c_5t": {
 "es": "Avisar de un problema",
@@ -525,12 +561,12 @@ window.TEXTOS = {
 "ca": "Normes de la xarxa"
 },
 "c_n1": {
-"es": "Nunca se cobra dinero: ni por un viaje ni por un préstamo.",
-"ca": "Mai no es cobren diners: ni per un viatge ni per un préstec."
+"es": "Nunca se cobra dinero, en ninguna plataforma.",
+"ca": "Mai no es cobren diners, a cap plataforma."
 },
 "c_n2": {
-"es": "Sé puntual. Si no puedes ir, avisa con tiempo.",
-"ca": "Sigues puntual. Si no hi pots anar, avisa amb temps."
+"es": "Cumple lo que acuerdas. Si no puedes, avisa con tiempo.",
+"ca": "Compleix el que acordes. Si no pots, avisa amb temps."
 },
 "c_n3": {
 "es": "Devuelve lo que te dejan como te lo dejaron.",
@@ -557,8 +593,8 @@ window.TEXTOS = {
 "ca": "Els ambaixadors del teu poble"
 },
 "a_embSub": {
-"es": "Personas de confianza que te ayudan a crear tu cuenta y a hacer tu primer viaje.",
-"ca": "Persones de confiança que t’ajuden a crear el compte i a fer el primer viatge."
+"es": "Personas de confianza que te ayudan a crear tu cuenta y a dar tus primeros pasos en la red.",
+"ca": "Persones de confiança que t’ajuden a crear el compte i a fer els primers passos a la xarxa."
 },
 "a_emb": {
 "es": "Embajador",
@@ -649,12 +685,12 @@ window.TEXTOS = {
 "ca": "Com crear el teu compte"
 },
 "a_v2": {
-"es": "Cómo pedir un viaje",
-"ca": "Com demanar un viatge"
+"es": "Cómo funciona la red",
+"ca": "Com funciona la xarxa"
 },
 "a_v3": {
-"es": "Cómo ofrecer tu coche",
-"ca": "Com oferir el teu cotxe"
+"es": "Cómo usar una plataforma",
+"ca": "Com fer servir una plataforma"
 },
 "a_v4": {
 "es": "Cómo regalar puntos",
@@ -1009,12 +1045,12 @@ window.TEXTOS = {
 "ca": "Historial de punts"
 },
 "f_h1": {
-"es": "Viaje a la estación (conduces tú)",
-"ca": "Viatge a l’estació (condueixes tu)"
+"es": "Viajes · llevaste a alguien a la estación",
+"ca": "Viatges · vas portar algú a l’estació"
 },
 "f_h2": {
-"es": "Te dejan una herramienta",
-"ca": "Et deixen una eina"
+"es": "Herramientas · te dejaron una escalera",
+"ca": "Eines · et van deixar una escala"
 },
 "f_h3": {
 "es": "Bienvenida a la red",
@@ -1025,8 +1061,8 @@ window.TEXTOS = {
 "ca": "Persones que ajudo"
 },
 "f_ayudoTxt": {
-"es": "Pide viajes para un familiar o un vecino que no usa el móvil.",
-"ca": "Demana viatges per a un familiar o un veí que no fa servir el mòbil."
+"es": "Pide ayuda en cualquier plataforma para un familiar o un vecino que no usa el móvil.",
+"ca": "Demana ajuda a qualsevol plataforma per a un familiar o un veí que no fa servir el mòbil."
 },
 "f_nadie": {
 "es": "Todavía no has añadido a nadie.",

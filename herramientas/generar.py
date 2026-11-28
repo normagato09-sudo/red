@@ -141,44 +141,53 @@ def pagina(activa, titulo_k, cuerpo, archivo):
 def p_inicio():
     atajos = ''.join(f'''<a class="tarjeta tarjeta--viva atajo" href="{URL[p]}">
 <span>{tx("strong", f"i_a{n}t")}<span class="suave" data-t="i_a{n}x" style="display:block;margin-top:6px;font-size:17px">{es(f"i_a{n}x")}</span></span>
-<span class="atajo__ir">{tx("span", f"i_a{n}c")}{icono(FLECHA, 20, ancho=2.4)}</span></a>''' for n, p in [(1, 'plataformas'), (2, 'confianza'), (3, 'ayuda')])
+<span class="atajo__ir">{tx("span", f"i_a{n}c")}{icono(FLECHA, 20, ancho=2.4)}</span></a>''' for n, p in [(1, 'ideas'), (2, 'confianza'), (3, 'ayuda')])
     filas = ''.join(f'''<li class="tarjeta tarjeta--viva"><span class="ranking__pos" aria-hidden="true">{i}</span>
 <span style="flex:1;min-width:0;display:flex;flex-direction:column"><strong style="font-size:20px">[PUEBLO]</strong>{tx("span", "i_ayudas", 'class="nota"')}</span>
 <span class="ranking__caras" aria-hidden="true"><span style="background:#F6E3D9"></span><span style="background:#E6EEF4"></span><span style="background:#E5EBDC"></span></span></li>''' for i in range(1, 6))
+    coche = 'M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM7.5 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM16.5 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z'
+    planta = 'M12 21V10M12 10c0-4 3-6 7-6 0 4-3 6-7 6zM12 13c0-3-2-5-6-5 0 3 2 5 6 5zM6 21h12'
+    mas = 'M12 5v14M5 12h14'
+    plats = [(coche, '#1D4F73', '#E6EEF4', 'i_platViajes', 'i_platViajesTxt', 'i_primera', 'etiqueta--olivo'),
+             (planta, '#4F6B3A', '#E5EBDC', 'i_platHerr', 'i_platHerrTxt', 'i_pronto', 'etiqueta--sol'),
+             (mas, '#4A4033', '#EFE7D8', 'i_platMas', 'i_platMasTxt', 'i_ideas', 'etiqueta--mar')]
+    lista_plats = ''.join(f'''<li style="display:flex;align-items:center;gap:14px;padding:14px;border-radius:18px;background:{bg}">
+<span class="icono-caja" style="width:52px;height:52px;background:#fff">{icono(d, 28, col, 1.9)}</span>
+<span style="flex:1;min-width:0;display:flex;flex-direction:column">{tx("strong", t1, 'style="font-size:19px"')}{tx("span", t2, 'class="suave" style="font-size:16px"')}</span>
+{tx("span", et, f'class="etiqueta {cls}" style="font-size:14px;padding:4px 12px"')}</li>''' for d, col, bg, t1, t2, et, cls in plats)
+    pasos_col = [('#E6EEF4', '#1D4F73'), ('#F6E3D9', '#A8471F'), ('#E5EBDC', '#2F4321'), ('#FBEFC9', '#6A4A00')]
+    pasos = ''.join(f'''<li class="tarjeta tarjeta--viva" style="display:flex;flex-direction:column;gap:10px">
+<span aria-hidden="true" class="icono-caja" style="width:52px;height:52px;background:{b};color:{c};font-family:var(--fuente-titulos);font-size:24px;font-weight:800">{i}</span>
+{tx("h3", f"i_c{i}t", 'class="h3"')}{tx("p", f"i_c{i}x", 'class="suave" style="font-size:17px"')}</li>''' for i, (b, c) in enumerate(pasos_col, 1))
     return f'''<div class="contenedor portada">
 <div class="portada__texto sube">
 <p class="etiqueta etiqueta--sol" style="margin-bottom:18px">{icono(PIN, 18, ancho=2.2)}{tx("span", "i_donde")}</p>
-<h1 class="portada__titulo">{tx("span", "i_h1a")} {tx("em", "i_h1b")}</h1>
+<h1 class="portada__titulo" style="max-width:15ch">{tx("span", "i_h1a")} {tx("em", "i_h1b")}</h1>
 {tx("p", "i_sub", 'class="portada__sub"')}
-<article class="tarjeta tarjeta--viva ejemplo-viaje" {aria("i_ejemploAria")}>
-<div style="position:relative">
-<div class="cara cara--teja" role="img" {aria("i_fotoVecina")} style="width:76px;height:76px;font-size:26px;border-width:3px">M</div>
-<span class="ejemplo-viaje__sello" aria-hidden="true">{icono(CHECK, 14, "#FFFFFF", 3.2)}</span>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+<a class="boton boton--mar" href="plataformas.html" data-t="i_verPlat">{es("i_verPlat")}</a>
+<a class="boton boton--linea" href="#como-funciona" data-t="i_comoCta">{es("i_comoCta")}</a>
 </div>
-<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
-{tx("span", "i_ejemplo", 'class="ejemplo-viaje__antetitulo"')}
-<strong style="font-size:19px">Montse · {tx("span", "i_de")} Verges</strong>
-{tx("span", "i_exViaje", 'class="suave" style="font-size:17px"')}
-{tx("span", "i_exPlazas", 'style="font-size:15px;color:#4F6B3A;font-weight:700"')}
 </div>
-</article>
+<section class="tarjeta tarjeta--marcada portada__form sube-2" {aria("i_mapaAria")} style="display:flex;flex-direction:column;gap:16px">
+{tx("h2", "i_mapaTit", 'style="font-size:26px"')}
+<div style="display:flex;align-items:center;gap:14px;padding:14px;border-radius:18px;border:2px dashed var(--borde-campo)">
+<div class="cara cara--teja" role="img" {aria("i_fotoVecina")} style="width:64px;height:64px;font-size:22px;border-width:3px">M</div>
+<span style="display:flex;flex-direction:column">{tx("strong", "i_tuCuenta", 'style="font-size:19px"')}{tx("span", "i_tuCuentaTxt", 'class="suave" style="font-size:16px"')}</span>
 </div>
-<form class="tarjeta tarjeta--marcada portada__form formulario sube-2" id="form-viaje" aria-labelledby="pedir-titulo" novalidate>
-<h2 id="pedir-titulo" style="font-size:28px" data-t="i_form">{es("i_form")}</h2>
-<label class="campo">{tx("span", "i_desde")}<input type="text" name="desde" {ph("i_desdePh")}></label>
-<label class="campo">{tx("span", "i_hasta")}<input type="text" name="hasta" {ph("i_hastaPh")}></label>
-<label class="campo">{tx("span", "i_cuando")}<input type="text" name="cuando" {ph("i_cuandoPh")}></label>
-<label class="casilla"><input type="checkbox" id="para-otra" aria-controls="otra-persona" aria-expanded="false">{tx("span", "i_otra")}</label>
-<div class="otra-persona sube" id="otra-persona" hidden>
-<label class="campo">{tx("span", "i_oNombre")}<input type="text" name="otraNombre" {ph("i_oNombrePh")}></label>
-<label class="campo">{tx("span", "i_oTel")}<input type="tel" name="otraTel"></label>
-{tx("p", "i_oNota")}
+<svg width="24" height="22" viewBox="0 0 24 22" aria-hidden="true" style="align-self:center"><path d="M12 0v18M5 12l7 7 7-7" fill="none" stroke="#C0562F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<ul style="display:flex;flex-direction:column;gap:10px">{lista_plats}</ul>
+</section>
 </div>
-<button type="submit" class="boton boton--mar boton--ancho" style="min-height:60px;font-size:20px" data-t="i_buscar">{es("i_buscar")}</button>
-<p class="aviso aviso--ok" id="buscando" role="status" hidden data-t="i_buscando">{es("i_buscando")}</p>
-<a href="plataformas.html" style="display:flex;justify-content:center;align-items:center;min-height:48px;font-size:17px;font-weight:700" data-t="i_ofrecer">{es("i_ofrecer")}</a>
-</form>
+
+<section id="como-funciona" class="contenedor" style="padding-bottom:clamp(48px,7vw,88px);scroll-margin-top:100px" aria-labelledby="como-tit">
+{tx("h2", "i_comoTit", 'id="como-tit" class="h2"')}{tx("p", "i_comoSub", 'class="suave" style="margin:8px 0 28px"')}
+<ol class="fila">{pasos}</ol>
+<div style="margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:22px 24px;border-radius:24px;background:var(--teja-claro)">
+<span class="icono-caja" style="background:#fff">{icono("M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8", 28, "#A8471F")}</span>
+<div style="flex:1 1 300px;min-width:0">{tx("strong", "i_otraTit", 'style="font-size:20px"')}{tx("p", "i_otraTxt", 'style="font-size:17px;color:#4A2A18;margin-top:4px"')}</div>
 </div>
+</section>
 
 <section class="franja-mar" aria-labelledby="puntos-red">
 <svg class="franja-mar__ondas" width="420" height="160" viewBox="0 0 420 160" aria-hidden="true"><path d="M0 40 C70 10 140 70 210 40 S350 10 420 40 M0 90 C70 60 140 120 210 90 S350 60 420 90 M0 140 C70 110 140 170 210 140 S350 110 420 140" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"></path></svg>
@@ -222,9 +231,9 @@ def p_plataformas():
 <div style="padding:22px;border-radius:20px;background:var(--teja-claro)">{tx("strong", "p_pasTit", 'style="font-size:20px"')}{tx("p", "p_pasTxt", 'style="margin-top:6px;font-size:17px"')}</div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
-<a class="boton boton--mar" href="index.html#form-viaje" data-t="p_pedir">{es("p_pedir")}</a>
-<a class="boton boton--linea" href="index.html#form-viaje" data-t="p_ofrecer">{es("p_ofrecer")}</a>
+<button type="button" class="boton boton--mar" id="ir-viajes" aria-controls="viajes-pronto" data-t="p_irViajes">{es("p_irViajes")}</button>
 </div>
+<p class="aviso aviso--ok" id="viajes-pronto" role="status" hidden data-t="p_viajesPronto">{es("p_viajesPronto")}</p>
 </div>
 </article>
 <div class="fila" style="gap:24px">

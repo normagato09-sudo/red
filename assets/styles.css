@@ -242,3 +242,4 @@ legend { padding: 0; margin-bottom: 8px; font-size: 17px; font-weight: 700; }
 .historial strong { white-space: nowrap; font-size: 19px; }
 .mas { color: var(--olivo-texto); }
 .menos { color: var(--teja-texto); }
+.etiqueta--mar { background: #fff; color: var(--mar); border: 2px solid var(--mar); }
